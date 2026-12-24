@@ -1,0 +1,47 @@
+{
+  "username": "omkar14-droid",
+  "name": "Omkar Pramod Kadam",
+  "accent": "#ff7a45",
+  "roles": [
+    "Aspiring Data Scientist"
+  ],
+  "chips": [
+    "@omkar14-droid",
+    "shipping in public"
+  ],
+  "headlines": [
+    "I build data projects that turn information into insight.",
+    "Open source: PowerBI_Project, Machine-Learning-Project.",
+    "Currently learning machine learning and data visualisation."
+  ],
+  "about": "Aspiring data scientist who builds projects exploring real-world data \u00e2\u20ac\u201d from SDG indicators to customer churn prediction. I care about turning raw data into clear, explainable insights and dashboards.",
+  "now": "building data and ML projects and learning advanced machine learning.",
+  "links": [
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@omkar14-droid",
+      "url": "https://github.com/omkar14-droid"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "PowerBI_Project",
+      "description": "Explores education, employment, and economic growth using UN SDG data.",
+      "language": "Power BI",
+      "language_color": "#F2C811"
+    },
+    {
+      "repo": "Machine-Learning-Project",
+      "description": "Customer churn prediction with ML models, SMOTE, SHAP explainability, and Power BI.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": [
+    "py",
+    "postgres",
+    "docker"
+  ]
+}
